@@ -1,0 +1,16 @@
+C:\Users\User\source\repos\ProjetoBilheteria\ProjetoBilheteria\obj\Debug\net8.0-windows\ProjetoBilheteria.Form1.resources
+C:\Users\User\source\repos\ProjetoBilheteria\ProjetoBilheteria\obj\Debug\net8.0-windows\ProjetoBilheteria.csproj.GenerateResource.cache
+C:\Users\User\source\repos\ProjetoBilheteria\ProjetoBilheteria\obj\Debug\net8.0-windows\ProjetoBilheteria.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\source\repos\ProjetoBilheteria\ProjetoBilheteria\obj\Debug\net8.0-windows\ProjetoBilheteria.AssemblyInfoInputs.cache
+C:\Users\User\source\repos\ProjetoBilheteria\ProjetoBilheteria\obj\Debug\net8.0-windows\ProjetoBilheteria.AssemblyInfo.cs
+C:\Users\User\source\repos\ProjetoBilheteria\ProjetoBilheteria\obj\Debug\net8.0-windows\ProjetoBilheteria.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\ProjetoBilheteria\ProjetoBilheteria\bin\Debug\net8.0-windows\ProjetoBilheteria.exe
+C:\Users\User\source\repos\ProjetoBilheteria\ProjetoBilheteria\bin\Debug\net8.0-windows\ProjetoBilheteria.deps.json
+C:\Users\User\source\repos\ProjetoBilheteria\ProjetoBilheteria\bin\Debug\net8.0-windows\ProjetoBilheteria.runtimeconfig.json
+C:\Users\User\source\repos\ProjetoBilheteria\ProjetoBilheteria\bin\Debug\net8.0-windows\ProjetoBilheteria.dll
+C:\Users\User\source\repos\ProjetoBilheteria\ProjetoBilheteria\bin\Debug\net8.0-windows\ProjetoBilheteria.pdb
+C:\Users\User\source\repos\ProjetoBilheteria\ProjetoBilheteria\obj\Debug\net8.0-windows\ProjetoBilheteria.dll
+C:\Users\User\source\repos\ProjetoBilheteria\ProjetoBilheteria\obj\Debug\net8.0-windows\refint\ProjetoBilheteria.dll
+C:\Users\User\source\repos\ProjetoBilheteria\ProjetoBilheteria\obj\Debug\net8.0-windows\ProjetoBilheteria.pdb
+C:\Users\User\source\repos\ProjetoBilheteria\ProjetoBilheteria\obj\Debug\net8.0-windows\ProjetoBilheteria.genruntimeconfig.cache
+C:\Users\User\source\repos\ProjetoBilheteria\ProjetoBilheteria\obj\Debug\net8.0-windows\ref\ProjetoBilheteria.dll
